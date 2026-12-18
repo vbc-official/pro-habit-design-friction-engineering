@@ -1,0 +1,17 @@
+{
+  "name": "pro-habit-design-friction-engineering",
+  "displayName": "Building Sticky Habits via Cue Design and Friction Engineering (Xây dựng thói quen bền vững qua thiết kế tín hiệu và điều chỉnh ma sát)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-habit-design-friction-engineering",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Building Sticky Habits via Cue Design and Friction Engineering | Xây dựng thói quen bền vững qua thiết kế tín hiệu và điều chỉnh ma sát - Ứng dụng khoa học hành vi với vòng lặp tín",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-habit-design-friction-engineering (Xây dựng thói quen bền vững qua thiết kế tín hiệu và điều chỉnh ma sát) to my current task",
+    "Validate inputs and checklist for pro-habit-design-friction-engineering"
+  ]
+}
